@@ -1,10 +1,16 @@
 <p align="center">
+  <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+  <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+</p>
+
+<p align="center">
   <img src="assets/banner.svg" alt="Awesome Air-Gapped Cyber Vaulting - Immutable WORM Storage & Ransomware Recovery Banner" width="100%"/>
 </p>
 
-# Awesome Air-Gapped Cyber Vaulting
+# 🛡️ Awesome Air-Gapped Cyber Vaulting
 
-## Top Air-Gapped Cyber Vaulting & Immutable Backup Ecosystem
+## 🚀 Top Air-Gapped Cyber Vaulting & Immutable Backup Ecosystem
 
 
 
@@ -32,7 +38,7 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📑 Table of Contents
 
 - [SaaS/Hosted Platforms](#saashosted-platforms)
 
@@ -44,11 +50,11 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global cyber recovery and air-gapped data vaulting market is estimated at **$12B–$16B** in 2027, driven by strict ransomware resilience mandates (DORA, NIS2, SEC) and immutable AI/cloud data protection. The sector is **moderately fragmented**, with enterprise backup incumbents (Dell, Cohesity, Rubrik, Veeam, Commvault) competing alongside specialized cloud-native WORM storage providers (Wasabi, Backblaze) and purpose-built immutable appliances (Object First).
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -65,7 +71,7 @@ The global cyber recovery and air-gapped data vaulting market is estimated at **
 
 
 
-## Open-Source GitHub Projects
+## 🔓 Open-Source GitHub Projects
 
 - **[MinIO](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance open-source S3-compatible object storage supporting strict WORM Object Lock (Compliance & Governance modes), versioning, KMS encryption, and automated site replication for self-hosted cyber vaults.
@@ -128,7 +134,7 @@ The global cyber recovery and air-gapped data vaulting market is estimated at **
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -146,10 +152,20 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
 - This is a **community-curated** list — not exhaustive and not an endorsement.
 
 - True cyber vaulting requires a **pull-based** replication architecture (so production hosts never hold write/delete credentials to the vault), hardware- or compliance-enforced WORM locks, separate identity/KMS domains, and regular recovery drills.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Air-Gapped-Cyber-Vaulting&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Air-Gapped-Cyber-Vaulting&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring **Awesome Air-Gapped Cyber Vaulting**! If you found this curated list helpful, please consider **starring ⭐, forking 🍴, and sharing 🔗** the repository with your team and community.
+
+☕ **[Sponsor / Buy me a coffee on GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**
