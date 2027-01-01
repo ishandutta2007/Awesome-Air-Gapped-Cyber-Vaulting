@@ -1,127 +1,251 @@
 # Awesome-Air-Gapped-Cyber-Vaulting
 
-# Top Air-Gapped Cyber Vaulting Ecosystem
-
-**Curated List of SaaS Products & Open-Source GitHub Projects**  
-*Focused on Air-Gapped Cyber Vaulting, Immutable WORM Storage, Zero-Trust Data Isolation & Ransomware Recovery Vaults*  
-**Last updated: January 2027**
-
-This repository tracks notable **SaaS platforms** and **open-source projects** for **Air-Gapped Cyber Vaulting**. These solutions isolate critical backups, AI training/model datasets, and recovery configurations behind physical or logical air gaps, enforce Write-Once-Read-Many (WORM) immutability, require multi-party quorum approvals for destructive changes, and validate clean recovery points against ransomware corruption.
-
-**Examples** include Cohesity Cyber Vaulting and Air-Gapped Storage (FortKnox & FortKnox Self-Managed), Rubrik Vault, Dell PowerProtect Cyber Recovery, Commvault Air Gap Protect, Druva, Veeam, Backblaze Object Lock, Wasabi, Object First, and Clumio (the category leaders). 
-
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, S3 WORM object-lock vaulting, append-only encrypted backup repositories, ZFS/Btrfs immutable snapshot replication, and air-gapped tape/disk orchestration — ideal for backup architects, cyber resilience engineers, storage administrators, and SecOps teams.
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-## Table of Contents
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-- [Open-Source GitHub Projects](#open-source-github-projects)
-- [How to Contribute](#how-to-contribute)
-- [Disclaimer](#disclaimer)
-
-## SaaS/Hosted Platforms
-
-- **[Cohesity Cyber Vaulting & Air-Gapped Storage (FortKnox & FortKnox Self-Managed)](https://cohesity.com)**  
-  SaaS and self-managed cyber vaulting solution providing logically and physically isolated immutable copies, DataLock WORM enforcement, quorum access controls, and automated clean-room recovery.
-
-- **[Rubrik Security Cloud (Rubrik Vault)](https://rubrik.com)**  
-  Cloud-hosted, zero-trust cyber vaulting service storing immutable, append-only backup copies in isolated cloud enclaves with AI-driven anomaly detection and clean recovery point identification.
-
-- **[Dell PowerProtect Cyber Recovery](https://dell.com)**  
-  Enterprise cyber recovery vault combining an automated operational air gap, hardware-enforced retention locks, and CyberSense AI-based content analytics to detect data corruption.
-
-- **[Commvault Air Gap Protect](https://commvault.com)**  
-  Cloud-managed, isolated immutable storage service featuring multi-layered zero-trust access controls, multi-admin authorization, and seamless integration with Cleanroom Recovery.
-
-- **[Druva Data Resiliency Cloud](https://druva.com)**  
-  100% SaaS, air-gapped cyber resilience platform offering immutable cloud backups, envelope encryption, ransomware rollback, and automated quarantine workflows.
-
-- **[Veeam Data Cloud Vault](https://veeam.com)**  
-  Fully managed, zero-trust cloud storage service delivering immutable, logically air-gapped backups built on Zero Trust Data Resilience (ZTDR) principles.
-
-- **[Backblaze B2 Object Lock](https://backblaze.com)**  
-  Cloud object storage supporting S3-compatible WORM Object Lock (Governance and Compliance modes) to prevent premature deletion or modification of critical backup archives.
-
-- **[Wasabi Hot Cloud Storage (Object Lock & Multi-User Auth)](https://wasabi.com)**  
-  High-speed immutable cloud storage offering S3 Object Lock, bucket-level compliance immutability, and multi-user authorization for cyber vault protection.
-
-- **[Object First (Ootbi)](https://objectfirst.com)**  
-  Ransomware-proof, out-of-the-box immutable object storage appliance engineered specifically for Veeam backups with zero root access and native S3 Object Lock.
-
-- **[Clumio (A Commvault Company)](https://clumio.com)**  
-  Air-gapped, immutable cloud backup-as-a-service protecting AWS workloads (S3, DynamoDB, RDS, EC2) inside isolated accounts with rapid granular recovery.
-
-## Open-Source GitHub Projects
-
-- **[MinIO](https://github.com)**  
-  High-performance open-source S3-compatible object storage supporting strict WORM Object Lock (Compliance & Governance modes), versioning, KMS encryption, and automated site replication for self-hosted cyber vaults.
-
-- **[Restic](https://github.com)**  
-  Fast, deduplicating, end-to-end encrypted open-source backup tool supporting append-only server mode (`rest-server --append-only`) and S3 Object Lock backends for tamper-proof vaulting.
-
-- **[Restic REST Server](https://github.com)**  
-  Lightweight open-source HTTP backup server featuring a strict append-only mode that prevents compromised client hosts from deleting or altering historical backup snapshots.
-
-- **[BorgBackup](https://github.com)**  
-  Deduplicating, authenticated, and encrypted open-source backup program supporting server-side append-only repositories (`--append-only`) to neutralize ransomware deletion attempts.
-
-- **[Kopia](https://github.com)**  
-  Cross-platform open-source backup and snapshot tool offering client-side encryption, content-addressable deduplication, retention policies, and S3 Object Lock immutability support.
-
-- **[Proxmox Backup Server](https://github.com)**  
-  Enterprise-grade open-source backup solution featuring incremental deduplicated backups, client-side encryption, datastore sync across isolated remote vaults, and immutable namespace controls.
-
-- **[OpenZFS & Sanoid / Syncoid](https://github.com)**  
-  Open-source copy-on-write filesystem and snapshot replication toolset enabling read-only, immutable snapshot retention (`zfs hold`) and scheduled pull-based air-gap replication.
-
-- **[ZFS Replication (`zrepl`)](https://github.com)**  
-  Modern open-source ZFS dataset replication daemon supporting pull-mode architectures where an isolated vault server pulls snapshots from production without exposing vault credentials.
-
-- **[Rustic](https://github.com)**  
-  Fast, Rust-based open-source encrypted backup engine compatible with the Restic repository format and supporting cold-storage/air-gapped media workflows and S3 Object Lock.
-
-- **[Duplicacy](https://github.com)**  
-  Lock-free deduplicating open-source cloud backup tool supporting client-side encryption, S3 Object Lock, and multi-destination replication to isolated storage targets.
-
-- **[Velero](https://github.com)**  
-  CNCF open-source Kubernetes backup and disaster recovery tool supporting scheduled cluster/PV snapshots into WORM-locked S3 object storage vaults.
-
-- **[Barman (Backup and Recovery Manager for PostgreSQL)](https://github.com)**  
-  Open-source disaster recovery and point-in-time recovery (PITR) vaulting tool for PostgreSQL enabling remote WAL archiving and isolated geo-redundant backup repositories.
-
-- **[pgBackRest](https://github.com)**  
-  Reliable open-source PostgreSQL backup and restore engine supporting encrypted repositories, multi-repo replication, and S3 Object Lock immutability.
-
-- **[Bacula Community](https://github.com)**  
-  Modular open-source enterprise backup, recovery, and verification suite supporting physical tape libraries (LTO WORM) and disk-based air-gapped storage pools.
-
-- **[Bareos](https://github.com)**  
-  Open-source cross-network backup, archiving, and recovery software featuring native LTO hardware tape encryption, WORM media support, and offline air-gapped vaulting.
-
-- **[Garage](https://github.com)**  
-  Lightweight, self-hosted, geo-distributed open-source S3-compatible object store built in Rust for resilient, multi-site immutable artifact and backup storage.
-
-### Additional Strong Open-Source Options
-
-- **[rclone](https://github.com)** for scripted, pull-based encrypted synchronization and checksum verification between production storage and isolated air-gapped vaults.
-- **[Ceph (RADOS Gateway)](https://github.com)** for petabyte-scale distributed open-source storage supporting S3 Object Lock and immutable WORM bucket policies.
-- **[Btrbk](https://github.com)** for automated read-only Btrfs snapshot creation and pull-based SSH backup transfers to isolated vault servers.
-- **[OpenBao](https://github.com)** for open-source KMS key management, unseal quorum controls, and cryptographic key isolation separate from backup storage.
-- **[ClamAV](https://github.com)** for automated offline malware scanning of mounted backup snapshots inside air-gapped recovery staging zones.
-
-**Frameworks for building custom systems**: Combine **MinIO (S3 Object Lock)** or **OpenZFS + Syncoid** (immutable storage & pull-based replication) with **Restic / Kopia** (client-side encrypted deduplication), **OpenBao** (quorum-protected KMS keys), and **ClamAV** (pre-restore malware validation) for a complete self-hosted air-gapped cyber vault.
-
-## How to Contribute
-
-1. Fork the repo.
-2. Add/edit entries in `README.md` (follow existing format).
-3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
-4. Submit PR with a short explanation.
-
-Star the repo if you find it useful!
-
-## Disclaimer
-
-- This is a **community-curated** list — not exhaustive and not an endorsement.
+## Top Air-Gapped Cyber Vaulting Ecosystem
+
+
+
+**Curated List of SaaS Products & Open-Source GitHub Projects**  
+
+*Focused on Air-Gapped Cyber Vaulting, Immutable WORM Storage, Zero-Trust Data Isolation & Ransomware Recovery Vaults*  
+
+**Last updated: January 2027**
+
+
+
+This repository tracks notable **SaaS platforms** and **open-source projects** for **Air-Gapped Cyber Vaulting**. These solutions isolate critical backups, AI training/model datasets, and recovery configurations behind physical or logical air gaps, enforce Write-Once-Read-Many (WORM) immutability, require multi-party quorum approvals for destructive changes, and validate clean recovery points against ransomware corruption.
+
+
+
+**Examples** include Cohesity Cyber Vaulting and Air-Gapped Storage (FortKnox & FortKnox Self-Managed), Rubrik Vault, Dell PowerProtect Cyber Recovery, Commvault Air Gap Protect, Druva, Veeam, Backblaze Object Lock, Wasabi, Object First, and Clumio (the category leaders). 
+
+
+
+**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, S3 WORM object-lock vaulting, append-only encrypted backup repositories, ZFS/Btrfs immutable snapshot replication, and air-gapped tape/disk orchestration — ideal for backup architects, cyber resilience engineers, storage administrators, and SecOps teams.
+
+
+
+Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
+
+
+
+## Table of Contents
+
+- [SaaS/Hosted Platforms](#saashosted-platforms)
+
+- [Open-Source GitHub Projects](#open-source-github-projects)
+
+- [How to Contribute](#how-to-contribute)
+
+- [Disclaimer](#disclaimer)
+
+
+
+## SaaS/Hosted Platforms
+
+
+
+- **[Cohesity Cyber Vaulting & Air-Gapped Storage (FortKnox & FortKnox Self-Managed)](https://cohesity.com)**  
+
+  SaaS and self-managed cyber vaulting solution providing logically and physically isolated immutable copies, DataLock WORM enforcement, quorum access controls, and automated clean-room recovery.
+
+
+
+- **[Rubrik Security Cloud (Rubrik Vault)](https://rubrik.com)**  
+
+  Cloud-hosted, zero-trust cyber vaulting service storing immutable, append-only backup copies in isolated cloud enclaves with AI-driven anomaly detection and clean recovery point identification.
+
+
+
+- **[Dell PowerProtect Cyber Recovery](https://dell.com)**  
+
+  Enterprise cyber recovery vault combining an automated operational air gap, hardware-enforced retention locks, and CyberSense AI-based content analytics to detect data corruption.
+
+
+
+- **[Commvault Air Gap Protect](https://commvault.com)**  
+
+  Cloud-managed, isolated immutable storage service featuring multi-layered zero-trust access controls, multi-admin authorization, and seamless integration with Cleanroom Recovery.
+
+
+
+- **[Druva Data Resiliency Cloud](https://druva.com)**  
+
+  100% SaaS, air-gapped cyber resilience platform offering immutable cloud backups, envelope encryption, ransomware rollback, and automated quarantine workflows.
+
+
+
+- **[Veeam Data Cloud Vault](https://veeam.com)**  
+
+  Fully managed, zero-trust cloud storage service delivering immutable, logically air-gapped backups built on Zero Trust Data Resilience (ZTDR) principles.
+
+
+
+- **[Backblaze B2 Object Lock](https://backblaze.com)**  
+
+  Cloud object storage supporting S3-compatible WORM Object Lock (Governance and Compliance modes) to prevent premature deletion or modification of critical backup archives.
+
+
+
+- **[Wasabi Hot Cloud Storage (Object Lock & Multi-User Auth)](https://wasabi.com)**  
+
+  High-speed immutable cloud storage offering S3 Object Lock, bucket-level compliance immutability, and multi-user authorization for cyber vault protection.
+
+
+
+- **[Object First (Ootbi)](https://objectfirst.com)**  
+
+  Ransomware-proof, out-of-the-box immutable object storage appliance engineered specifically for Veeam backups with zero root access and native S3 Object Lock.
+
+
+
+- **[Clumio (A Commvault Company)](https://clumio.com)**  
+
+  Air-gapped, immutable cloud backup-as-a-service protecting AWS workloads (S3, DynamoDB, RDS, EC2) inside isolated accounts with rapid granular recovery.
+
+
+
+## Open-Source GitHub Projects
+
+
+
+- **[MinIO](https://github.com)**  
+
+  High-performance open-source S3-compatible object storage supporting strict WORM Object Lock (Compliance & Governance modes), versioning, KMS encryption, and automated site replication for self-hosted cyber vaults.
+
+
+
+- **[Restic](https://github.com)**  
+
+  Fast, deduplicating, end-to-end encrypted open-source backup tool supporting append-only server mode (`rest-server --append-only`) and S3 Object Lock backends for tamper-proof vaulting.
+
+
+
+- **[Restic REST Server](https://github.com)**  
+
+  Lightweight open-source HTTP backup server featuring a strict append-only mode that prevents compromised client hosts from deleting or altering historical backup snapshots.
+
+
+
+- **[BorgBackup](https://github.com)**  
+
+  Deduplicating, authenticated, and encrypted open-source backup program supporting server-side append-only repositories (`--append-only`) to neutralize ransomware deletion attempts.
+
+
+
+- **[Kopia](https://github.com)**  
+
+  Cross-platform open-source backup and snapshot tool offering client-side encryption, content-addressable deduplication, retention policies, and S3 Object Lock immutability support.
+
+
+
+- **[Proxmox Backup Server](https://github.com)**  
+
+  Enterprise-grade open-source backup solution featuring incremental deduplicated backups, client-side encryption, datastore sync across isolated remote vaults, and immutable namespace controls.
+
+
+
+- **[OpenZFS & Sanoid / Syncoid](https://github.com)**  
+
+  Open-source copy-on-write filesystem and snapshot replication toolset enabling read-only, immutable snapshot retention (`zfs hold`) and scheduled pull-based air-gap replication.
+
+
+
+- **[ZFS Replication (`zrepl`)](https://github.com)**  
+
+  Modern open-source ZFS dataset replication daemon supporting pull-mode architectures where an isolated vault server pulls snapshots from production without exposing vault credentials.
+
+
+
+- **[Rustic](https://github.com)**  
+
+  Fast, Rust-based open-source encrypted backup engine compatible with the Restic repository format and supporting cold-storage/air-gapped media workflows and S3 Object Lock.
+
+
+
+- **[Duplicacy](https://github.com)**  
+
+  Lock-free deduplicating open-source cloud backup tool supporting client-side encryption, S3 Object Lock, and multi-destination replication to isolated storage targets.
+
+
+
+- **[Velero](https://github.com)**  
+
+  CNCF open-source Kubernetes backup and disaster recovery tool supporting scheduled cluster/PV snapshots into WORM-locked S3 object storage vaults.
+
+
+
+- **[Barman (Backup and Recovery Manager for PostgreSQL)](https://github.com)**  
+
+  Open-source disaster recovery and point-in-time recovery (PITR) vaulting tool for PostgreSQL enabling remote WAL archiving and isolated geo-redundant backup repositories.
+
+
+
+- **[pgBackRest](https://github.com)**  
+
+  Reliable open-source PostgreSQL backup and restore engine supporting encrypted repositories, multi-repo replication, and S3 Object Lock immutability.
+
+
+
+- **[Bacula Community](https://github.com)**  
+
+  Modular open-source enterprise backup, recovery, and verification suite supporting physical tape libraries (LTO WORM) and disk-based air-gapped storage pools.
+
+
+
+- **[Bareos](https://github.com)**  
+
+  Open-source cross-network backup, archiving, and recovery software featuring native LTO hardware tape encryption, WORM media support, and offline air-gapped vaulting.
+
+
+
+- **[Garage](https://github.com)**  
+
+  Lightweight, self-hosted, geo-distributed open-source S3-compatible object store built in Rust for resilient, multi-site immutable artifact and backup storage.
+
+
+
+### Additional Strong Open-Source Options
+
+
+
+- **[rclone](https://github.com)** for scripted, pull-based encrypted synchronization and checksum verification between production storage and isolated air-gapped vaults.
+
+- **[Ceph (RADOS Gateway)](https://github.com)** for petabyte-scale distributed open-source storage supporting S3 Object Lock and immutable WORM bucket policies.
+
+- **[Btrbk](https://github.com)** for automated read-only Btrfs snapshot creation and pull-based SSH backup transfers to isolated vault servers.
+
+- **[OpenBao](https://github.com)** for open-source KMS key management, unseal quorum controls, and cryptographic key isolation separate from backup storage.
+
+- **[ClamAV](https://github.com)** for automated offline malware scanning of mounted backup snapshots inside air-gapped recovery staging zones.
+
+
+
+**Frameworks for building custom systems**: Combine **MinIO (S3 Object Lock)** or **OpenZFS + Syncoid** (immutable storage & pull-based replication) with **Restic / Kopia** (client-side encrypted deduplication), **OpenBao** (quorum-protected KMS keys), and **ClamAV** (pre-restore malware validation) for a complete self-hosted air-gapped cyber vault.
+
+
+
+## How to Contribute
+
+
+
+1. Fork the repo.
+
+2. Add/edit entries in `README.md` (follow existing format).
+
+3. Include: name, link, 1–2 sentence description, and whether it's SaaS or open-source.
+
+4. Submit PR with a short explanation.
+
+
+
+Star the repo if you find it useful!
+
+
+
+## Disclaimer
+
+
+
+- This is a **community-curated** list — not exhaustive and not an endorsement.
+
 - True cyber vaulting requires a **pull-based** replication architecture (so production hosts never hold write/delete credentials to the vault), hardware- or compliance-enforced WORM locks, separate identity/KMS domains, and regular recovery drills.
