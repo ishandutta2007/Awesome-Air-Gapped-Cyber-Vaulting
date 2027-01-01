@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="100%" height="360">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0a0f1c"/>
+      <stop offset="50%" stop-color="#111827"/>
+      <stop offset="100%" stop-color="#091526"/>
+    </linearGradient>
+    <radialGradient id="orb1" cx="20%" cy="30%" r="40%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="orb2" cx="85%" cy="75%" r="45%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="1" stroke-opacity="0.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="360" fill="url(#bgGrad)" rx="16"/>
+  <rect width="1200" height="360" fill="url(#grid)" rx="16"/>
+  <rect width="1200" height="360" fill="url(#orb1)" rx="16"/>
+  <rect width="1200" height="360" fill="url(#orb2)" rx="16"/>
+
+  <!-- Animated Background Air-Gap Vault Nodes -->
+  <g opacity="0.35">
+    <circle cx="980" cy="180" r="95" fill="none" stroke="#0ea5e9" stroke-width="1.5" stroke-dasharray="8 6">
+      <animateTransform attributeName="transform" type="rotate" from="0 980 180" to="360 980 180" dur="30s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="980" cy="180" r="65" fill="none" stroke="#10b981" stroke-width="1.5" stroke-dasharray="5 5">
+      <animateTransform attributeName="transform" type="rotate" from="360 980 180" to="0 980 180" dur="20s" repeatCount="indefinite"/>
+    </circle>
+    <path d="M980 135 L1015 152 L1015 186 C1015 210 999 228 980 235 C961 228 945 210 945 186 L945 152 Z" fill="#0ea5e9" fill-opacity="0.15" stroke="#38bdf8" stroke-width="2">
+      <animate attributeName="opacity" values="0.6;1;0.6" dur="3s" repeatCount="indefinite"/>
+    </path>
+  </g>
+
+  <!-- Animated Floating Pills -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">
+    <g transform="translate(70, 260)">
+      <rect width="145" height="32" rx="16" fill="#0f172a" stroke="#0ea5e9" stroke-width="1.2"/>
+      <text x="72" y="21" fill="#38bdf8" text-anchor="middle">WORM Object Lock</text>
+      <animateTransform attributeName="transform" type="translate" values="70,260; 70,254; 70,260" dur="4s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(235, 260)">
+      <rect width="165" height="32" rx="16" fill="#0f172a" stroke="#10b981" stroke-width="1.2"/>
+      <text x="82" y="21" fill="#34d399" text-anchor="middle">Zero-Trust Air Gap</text>
+      <animateTransform attributeName="transform" type="translate" values="235,260; 235,266; 235,260" dur="4.5s" repeatCount="indefinite"/>
+    </g>
+    <g transform="translate(420, 260)">
+      <rect width="175" height="32" rx="16" fill="#0f172a" stroke="#8b5cf6" stroke-width="1.2"/>
+      <text x="87" y="21" fill="#a78bfa" text-anchor="middle">Ransomware Recovery</text>
+      <animateTransform attributeName="transform" type="translate" values="420,260; 420,254; 420,260" dur="5s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <!-- Foreground Title & Subtitle -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif">
+    <text x="70" y="135" fill="#f8fafc" font-size="44" font-weight="800" letter-spacing="-0.5">
+      Awesome Air-Gapped Cyber Vaulting
+    </text>
+    <text x="70" y="182" fill="#94a3b8" font-size="20" font-weight="400">
+      Curated SaaS Platforms &amp; Open-Source Projects for Immutable WORM Storage
+    </text>
+    <text x="70" y="214" fill="#64748b" font-size="15" font-weight="500">
+      Zero-Trust Data Isolation • Multi-Party Quorum • Clean-Room Recovery
+    </text>
+  </g>
+</svg>

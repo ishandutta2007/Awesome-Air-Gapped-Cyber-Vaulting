@@ -1,6 +1,10 @@
-# Awesome-Air-Gapped-Cyber-Vaulting
+<p align="center">
+  <img src="assets/banner.svg" alt="Awesome Air-Gapped Cyber Vaulting - Immutable WORM Storage & Ransomware Recovery Banner" width="100%"/>
+</p>
 
-## Top Air-Gapped Cyber Vaulting Ecosystem
+# Awesome Air-Gapped Cyber Vaulting
+
+## Top Air-Gapped Cyber Vaulting & Immutable Backup Ecosystem
 
 
 
