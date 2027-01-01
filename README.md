@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Cohesity Cyber Vaulting & Air-Gapped Storage (FortKnox & FortKnox Self-Managed)](https://cohesity.com)**  
-
-  SaaS and self-managed cyber vaulting solution providing logically and physically isolated immutable copies, DataLock WORM enforcement, quorum access controls, and automated clean-room recovery.
-
-
-
-- **[Rubrik Security Cloud (Rubrik Vault)](https://rubrik.com)**  
-
-  Cloud-hosted, zero-trust cyber vaulting service storing immutable, append-only backup copies in isolated cloud enclaves with AI-driven anomaly detection and clean recovery point identification.
-
-
-
-- **[Dell PowerProtect Cyber Recovery](https://dell.com)**  
-
-  Enterprise cyber recovery vault combining an automated operational air gap, hardware-enforced retention locks, and CyberSense AI-based content analytics to detect data corruption.
-
-
-
-- **[Commvault Air Gap Protect](https://commvault.com)**  
-
-  Cloud-managed, isolated immutable storage service featuring multi-layered zero-trust access controls, multi-admin authorization, and seamless integration with Cleanroom Recovery.
-
-
-
-- **[Druva Data Resiliency Cloud](https://druva.com)**  
-
-  100% SaaS, air-gapped cyber resilience platform offering immutable cloud backups, envelope encryption, ransomware rollback, and automated quarantine workflows.
-
-
-
-- **[Veeam Data Cloud Vault](https://veeam.com)**  
-
-  Fully managed, zero-trust cloud storage service delivering immutable, logically air-gapped backups built on Zero Trust Data Resilience (ZTDR) principles.
-
-
-
-- **[Backblaze B2 Object Lock](https://backblaze.com)**  
-
-  Cloud object storage supporting S3-compatible WORM Object Lock (Governance and Compliance modes) to prevent premature deletion or modification of critical backup archives.
-
-
-
-- **[Wasabi Hot Cloud Storage (Object Lock & Multi-User Auth)](https://wasabi.com)**  
-
-  High-speed immutable cloud storage offering S3 Object Lock, bucket-level compliance immutability, and multi-user authorization for cyber vault protection.
-
-
-
-- **[Object First (Ootbi)](https://objectfirst.com)**  
-
-  Ransomware-proof, out-of-the-box immutable object storage appliance engineered specifically for Veeam backups with zero root access and native S3 Object Lock.
-
-
-
-- **[Clumio (A Commvault Company)](https://clumio.com)**  
-
-  Air-gapped, immutable cloud backup-as-a-service protecting AWS workloads (S3, DynamoDB, RDS, EC2) inside isolated accounts with rapid granular recovery.
+| Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[Dell PowerProtect Cyber Recovery](https://dell.com)** | Enterprise cyber recovery vault combining an automated operational air gap, hardware-enforced retention locks, and CyberSense AI-based content analytics to detect data corruption. | Starting ~$2,500/TB/yr (appliance + CyberSense ELA) | 30-day enterprise PoC / guided evaluation | ~$95B+ annual rev (Dell Technologies) |
+| **[Cohesity Cyber Vaulting & Air-Gapped Storage (FortKnox)](https://cohesity.com)** | SaaS and self-managed cyber vaulting solution providing logically and physically isolated immutable copies, DataLock WORM enforcement, quorum access controls, and automated clean-room recovery. | Starting ~$100/TB/mo ($1,200/TB/yr add-on) | 30-day free trial (SaaS FortKnox) | ~$1.7B+ ARR (post-Veritas) |
+| **[Veeam Data Cloud Vault](https://veeam.com)** | Fully managed, zero-trust cloud storage service delivering immutable, logically air-gapped backups built on Zero Trust Data Resilience (ZTDR) principles. | Starting $14/TB/mo (Foundation), $4.50/TB/mo (Archive) | 30-day free trial (Veeam Data Cloud) | ~$1.5B+ ARR |
+| **[Rubrik Security Cloud (Rubrik Vault)](https://rubrik.com)** | Cloud-hosted, zero-trust cyber vaulting service storing immutable, append-only backup copies in isolated cloud enclaves with AI-driven anomaly detection and clean recovery point identification. | Starting ~$150/TB/mo (enterprise subscription) | 30-day guided PoC / trial | ~$1.3B ARR |
+| **[Commvault Air Gap Protect](https://commvault.com)** | Cloud-managed, isolated immutable storage service featuring multi-layered zero-trust access controls, multi-admin authorization, and seamless integration with Cleanroom Recovery. | Starting ~$12/TB/mo (cloud storage tier) | 30-day free trial (Commvault Cloud) | ~$1.2B ARR |
+| **[Druva Data Resiliency Cloud](https://druva.com)** | 100% SaaS, air-gapped cyber resilience platform offering immutable cloud backups, envelope encryption, ransomware rollback, and automated quarantine workflows. | Starting $150/TB/mo (servers/VMs) or $3/user/mo | 14-day free trial (no credit card required) | ~$300M+ ARR / $2B valuation |
+| **[Wasabi Hot Cloud Storage (Object Lock & Multi-User Auth)](https://wasabi.com)** | High-speed immutable cloud storage offering S3 Object Lock, bucket-level compliance immutability, and multi-user authorization for cyber vault protection. | Starting $7.99/TB/mo (1 TB min, 90-day retention) | 30-day free trial (up to 1 TB, no CC required) | ~$1.1B valuation |
+| **[Backblaze B2 Object Lock](https://backblaze.com)** | Cloud object storage supporting S3-compatible WORM Object Lock (Governance and Compliance modes) to prevent premature deletion or modification of critical backup archives. | Starting $6.95/TB/mo (free egress up to 3x storage) | 10 GB free forever | ~$130M ARR (public) |
+| **[Clumio (A Commvault Company)](https://clumio.com)** | Air-gapped, immutable cloud backup-as-a-service protecting AWS workloads (S3, DynamoDB, RDS, EC2) inside isolated accounts with rapid granular recovery. | Starting ~$10/TB/mo (AWS S3/DynamoDB backup) | 14-day free trial (AWS Marketplace) | Acquired by Commvault for $47M |
+| **[Object First (Ootbi)](https://objectfirst.com)** | Ransomware-proof, out-of-the-box immutable object storage appliance engineered specifically for Veeam backups with zero root access and native S3 Object Lock. | Starting ~$1,500/mo (consumption) or CapEx appliance | 30-day hardware/PoC evaluation | ~$30M+ est. rev (private) |
 
 
 
