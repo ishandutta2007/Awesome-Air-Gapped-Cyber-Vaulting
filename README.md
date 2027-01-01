@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global cyber recovery and air-gapped data vaulting market is estimated at **$12B–$16B** in 2027, driven by strict ransomware resilience mandates (DORA, NIS2, SEC) and immutable AI/cloud data protection. The sector is **moderately fragmented**, with enterprise backup incumbents (Dell, Cohesity, Rubrik, Veeam, Commvault) competing alongside specialized cloud-native WORM storage providers (Wasabi, Backblaze) and purpose-built immutable appliances (Object First).
+
 ## SaaS/Hosted Platforms
 
 | Product | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
