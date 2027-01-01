@@ -73,61 +73,61 @@ The global cyber recovery and air-gapped data vaulting market is estimated at **
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[MinIO](https://github.com/minio/minio)** [![GitHub stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
+- **[MinIO](https://github.com/minio/minio)** [![GitHub_Stars](https://img.shields.io/github/stars/minio/minio?style=social&color=white)](https://github.com/minio/minio/stargazers)  
   High-performance open-source S3-compatible object storage supporting strict WORM Object Lock (Compliance & Governance modes), versioning, KMS encryption, and automated site replication for self-hosted cyber vaults.
 
-- **[rclone](https://github.com/rclone/rclone)** [![GitHub stars](https://img.shields.io/github/stars/rclone/rclone?style=social&color=white)](https://github.com/rclone/rclone/stargazers)  
+- **[rclone](https://github.com/rclone/rclone)** [![GitHub_Stars](https://img.shields.io/github/stars/rclone/rclone?style=social&color=white)](https://github.com/rclone/rclone/stargazers)  
   Scripted, pull-based encrypted synchronization and checksum verification between production storage and isolated air-gapped vaults.
 
-- **[Restic](https://github.com/restic/restic)** [![GitHub stars](https://img.shields.io/github/stars/restic/restic?style=social&color=white)](https://github.com/restic/restic/stargazers)  
+- **[Restic](https://github.com/restic/restic)** [![GitHub_Stars](https://img.shields.io/github/stars/restic/restic?style=social&color=white)](https://github.com/restic/restic/stargazers)  
   Fast, deduplicating, end-to-end encrypted open-source backup tool supporting append-only server mode (`rest-server --append-only`) and S3 Object Lock backends for tamper-proof vaulting.
 
-- **[Ceph (RADOS Gateway)](https://github.com/ceph/ceph)** [![GitHub stars](https://img.shields.io/github/stars/ceph/ceph?style=social&color=white)](https://github.com/ceph/ceph/stargazers)  
+- **[Ceph (RADOS Gateway)](https://github.com/ceph/ceph)** [![GitHub_Stars](https://img.shields.io/github/stars/ceph/ceph?style=social&color=white)](https://github.com/ceph/ceph/stargazers)  
   Petabyte-scale distributed open-source storage supporting S3 Object Lock and immutable WORM bucket policies.
 
-- **[BorgBackup](https://github.com/borgbackup/borg)** [![GitHub stars](https://img.shields.io/github/stars/borgbackup/borg?style=social&color=white)](https://github.com/borgbackup/borg/stargazers)  
+- **[BorgBackup](https://github.com/borgbackup/borg)** [![GitHub_Stars](https://img.shields.io/github/stars/borgbackup/borg?style=social&color=white)](https://github.com/borgbackup/borg/stargazers)  
   Deduplicating, authenticated, and encrypted open-source backup program supporting server-side append-only repositories (`--append-only`) to neutralize ransomware deletion attempts.
 
-- **[OpenZFS](https://github.com/openzfs/zfs)** [![GitHub stars](https://img.shields.io/github/stars/openzfs/zfs?style=social&color=white)](https://github.com/openzfs/zfs/stargazers)  
+- **[OpenZFS](https://github.com/openzfs/zfs)** [![GitHub_Stars](https://img.shields.io/github/stars/openzfs/zfs?style=social&color=white)](https://github.com/openzfs/zfs/stargazers)  
   Open-source copy-on-write filesystem enabling read-only, immutable snapshot retention (`zfs hold`) and scheduled pull-based air-gap replication.
 
-- **[Kopia](https://github.com/kopia/kopia)** [![GitHub stars](https://img.shields.io/github/stars/kopia/kopia?style=social&color=white)](https://github.com/kopia/kopia/stargazers)  
+- **[Kopia](https://github.com/kopia/kopia)** [![GitHub_Stars](https://img.shields.io/github/stars/kopia/kopia?style=social&color=white)](https://github.com/kopia/kopia/stargazers)  
   Cross-platform open-source backup and snapshot tool offering client-side encryption, content-addressable deduplication, retention policies, and S3 Object Lock immutability support.
 
-- **[Velero](https://github.com/vmware-tanzu/velero)** [![GitHub stars](https://img.shields.io/github/stars/vmware-tanzu/velero?style=social&color=white)](https://github.com/vmware-tanzu/velero/stargazers)  
+- **[Velero](https://github.com/vmware-tanzu/velero)** [![GitHub_Stars](https://img.shields.io/github/stars/vmware-tanzu/velero?style=social&color=white)](https://github.com/vmware-tanzu/velero/stargazers)  
   CNCF open-source Kubernetes backup and disaster recovery tool supporting scheduled cluster/PV snapshots into WORM-locked S3 object storage vaults.
 
-- **[OpenBao](https://github.com/openbao/openbao)** [![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+- **[OpenBao](https://github.com/openbao/openbao)** [![GitHub_Stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
   Open-source KMS key management, unseal quorum controls, and cryptographic key isolation separate from backup storage.
 
-- **[ClamAV](https://github.com/Cisco-Talos/clamav)** [![GitHub stars](https://img.shields.io/github/stars/Cisco-Talos/clamav?style=social&color=white)](https://github.com/Cisco-Talos/clamav/stargazers)  
+- **[ClamAV](https://github.com/Cisco-Talos/clamav)** [![GitHub_Stars](https://img.shields.io/github/stars/Cisco-Talos/clamav?style=social&color=white)](https://github.com/Cisco-Talos/clamav/stargazers)  
   Automated offline malware scanning of mounted backup snapshots inside air-gapped recovery staging zones.
 
-- **[Duplicacy](https://github.com/gilbertchen/duplicacy)** [![GitHub stars](https://img.shields.io/github/stars/gilbertchen/duplicacy?style=social&color=white)](https://github.com/gilbertchen/duplicacy/stargazers)  
+- **[Duplicacy](https://github.com/gilbertchen/duplicacy)** [![GitHub_Stars](https://img.shields.io/github/stars/gilbertchen/duplicacy?style=social&color=white)](https://github.com/gilbertchen/duplicacy/stargazers)  
   Lock-free deduplicating open-source cloud backup tool supporting client-side encryption, S3 Object Lock, and multi-destination replication to isolated storage targets.
 
-- **[pgBackRest](https://github.com/pgbackrest/pgbackrest)** [![GitHub stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
+- **[pgBackRest](https://github.com/pgbackrest/pgbackrest)** [![GitHub_Stars](https://img.shields.io/github/stars/pgbackrest/pgbackrest?style=social&color=white)](https://github.com/pgbackrest/pgbackrest/stargazers)  
   Reliable open-source PostgreSQL backup and restore engine supporting encrypted repositories, multi-repo replication, and S3 Object Lock immutability.
 
-- **[Btrbk](https://github.com/digint/btrbk)** [![GitHub stars](https://img.shields.io/github/stars/digint/btrbk?style=social&color=white)](https://github.com/digint/btrbk/stargazers)  
+- **[Btrbk](https://github.com/digint/btrbk)** [![GitHub_Stars](https://img.shields.io/github/stars/digint/btrbk?style=social&color=white)](https://github.com/digint/btrbk/stargazers)  
   Automated read-only Btrfs snapshot creation and pull-based SSH backup transfers to isolated vault servers.
 
-- **[Rustic](https://github.com/rustic-rs/rustic)** [![GitHub stars](https://img.shields.io/github/stars/rustic-rs/rustic?style=social&color=white)](https://github.com/rustic-rs/rustic/stargazers)  
+- **[Rustic](https://github.com/rustic-rs/rustic)** [![GitHub_Stars](https://img.shields.io/github/stars/rustic-rs/rustic?style=social&color=white)](https://github.com/rustic-rs/rustic/stargazers)  
   Fast, Rust-based open-source encrypted backup engine compatible with the Restic repository format and supporting cold-storage/air-gapped media workflows and S3 Object Lock.
 
-- **[Barman (Backup and Recovery Manager for PostgreSQL)](https://github.com/EnterpriseDB/barman)** [![GitHub stars](https://img.shields.io/github/stars/EnterpriseDB/barman?style=social&color=white)](https://github.com/EnterpriseDB/barman/stargazers)  
+- **[Barman (Backup and Recovery Manager for PostgreSQL)](https://github.com/EnterpriseDB/barman)** [![GitHub_Stars](https://img.shields.io/github/stars/EnterpriseDB/barman?style=social&color=white)](https://github.com/EnterpriseDB/barman/stargazers)  
   Open-source disaster recovery and point-in-time recovery (PITR) vaulting tool for PostgreSQL enabling remote WAL archiving and isolated geo-redundant backup repositories.
 
-- **[ZFS Replication (`zrepl`)](https://github.com/zrepl/zrepl)** [![GitHub stars](https://img.shields.io/github/stars/zrepl/zrepl?style=social&color=white)](https://github.com/zrepl/zrepl/stargazers)  
+- **[ZFS Replication (`zrepl`)](https://github.com/zrepl/zrepl)** [![GitHub_Stars](https://img.shields.io/github/stars/zrepl/zrepl?style=social&color=white)](https://github.com/zrepl/zrepl/stargazers)  
   Modern open-source ZFS dataset replication daemon supporting pull-mode architectures where an isolated vault server pulls snapshots from production without exposing vault credentials.
 
-- **[Restic REST Server](https://github.com/restic/rest-server)** [![GitHub stars](https://img.shields.io/github/stars/restic/rest-server?style=social&color=white)](https://github.com/restic/rest-server/stargazers)  
+- **[Restic REST Server](https://github.com/restic/rest-server)** [![GitHub_Stars](https://img.shields.io/github/stars/restic/rest-server?style=social&color=white)](https://github.com/restic/rest-server/stargazers)  
   Lightweight open-source HTTP backup server featuring a strict append-only mode that prevents compromised client hosts from deleting or altering historical backup snapshots.
 
-- **[Bareos](https://github.com/bareos/bareos)** [![GitHub stars](https://img.shields.io/github/stars/bareos/bareos?style=social&color=white)](https://github.com/bareos/bareos/stargazers)  
+- **[Bareos](https://github.com/bareos/bareos)** [![GitHub_Stars](https://img.shields.io/github/stars/bareos/bareos?style=social&color=white)](https://github.com/bareos/bareos/stargazers)  
   Open-source cross-network backup, archiving, and recovery software featuring native LTO hardware tape encryption, WORM media support, and offline air-gapped vaulting.
 
-- **[Proxmox Backup Server](https://github.com/proxmox/proxmox-backup)** [![GitHub stars](https://img.shields.io/github/stars/proxmox/proxmox-backup?style=social&color=white)](https://github.com/proxmox/proxmox-backup/stargazers)  
+- **[Proxmox Backup Server](https://github.com/proxmox/proxmox-backup)** [![GitHub_Stars](https://img.shields.io/github/stars/proxmox/proxmox-backup?style=social&color=white)](https://github.com/proxmox/proxmox-backup/stargazers)  
   Enterprise-grade open-source backup solution featuring incremental deduplicated backups, client-side encryption, datastore sync across isolated remote vaults, and immutable namespace controls.
 
 **Frameworks for building custom systems**: Combine **MinIO (S3 Object Lock)** or **OpenZFS + Syncoid** (immutable storage & pull-based replication) with **Restic / Kopia** (client-side encrypted deduplication), **OpenBao** (quorum-protected KMS keys), and **ClamAV** (pre-restore malware validation) for a complete self-hosted air-gapped cyber vault.
